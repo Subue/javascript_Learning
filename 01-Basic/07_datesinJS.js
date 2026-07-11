@@ -22,7 +22,7 @@ console.log(myDates.toLocaleString());
 console.log(" TimeString");
 console.log(myDates.toTimeString());
 
-console.log(typeof myDates);
+console.log(typeof myDates);//object 
 
 let myCreatedDate = new Date(2003, 6, 15)
 console.log(myCreatedDate.toDateString());
@@ -45,7 +45,7 @@ console.log(Math.floor(Date.now()/1000));
 
 let newDate = new Date()
 console.log(newDate);
-console.log(newDate.getMonth);
+console.log(newDate.getMonth());
 console.log(`full year is${newDate.getFullYear()}`);
 
 newDate.toLocaleString('default',{
